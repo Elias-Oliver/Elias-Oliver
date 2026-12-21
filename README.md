@@ -1,18 +1,16 @@
 # Hola, soy Elías Oliver
 
- Estudiante de Desarrollo y Gestión de Software en la UTP.
+Estudio Desarrollo y Gestión de Software en la Universidad Tecnológica de Panamá.
 
- Interesado en desarrollo web, bases de datos y QA.
+Me interesan el desarrollo web, las bases de datos y el aseguramiento de calidad (QA).
 
- Panamá Oeste, Panamá.
+Vivo en Panamá Oeste y busco oportunidades en desarrollo de software o QA.
 
- Disponible para oportunidades laborales.
-
-## Portafolio y Curriculum Vitae
+## Portafolio y currículum
 
 [![Portafolio](https://img.shields.io/badge/Ver_mi_Portafolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://elias-oliver.github.io/Portafolio/)
 
-[![CV](https://img.shields.io/badge/Ver_mi_Curriculum-DC3545?style=for-the-badge&logo=googledocs&logoColor=white)](https://elias-oliver.github.io/Portafolio/CV-Elias-Oliver.pdf)
+[![CV](https://img.shields.io/badge/Ver_CV_actualizado-DC3545?style=for-the-badge&logo=googledocs&logoColor=white)](https://elias-oliver.github.io/Portafolio/CV-Elias-Oliver.pdf?v=832b4b80)
 
 ## Proyectos destacados
 
@@ -23,4 +21,4 @@
 
 ## Contacto
 
- Oliver-Elias507@outlook.com
+[Oliver-Elias507@outlook.com](mailto:Oliver-Elias507@outlook.com)
